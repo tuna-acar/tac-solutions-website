@@ -150,6 +150,21 @@
         "surface": "#2B1ACE",
         "onSurface": "#FFFFFF"
       }
+    },
+    "papier-schwarz": {
+      "name": "Papier und Schwarz",
+      "light": {
+        "ground": "#F3EFE6",
+        "mark": "#111111",
+        "surface": "#FFFFFF",
+        "onSurface": "#111111"
+      },
+      "dark": {
+        "ground": "#111111",
+        "mark": "#F3EFE6",
+        "surface": "#292929",
+        "onSurface": "#FFFFFF"
+      }
     }
   }
 }

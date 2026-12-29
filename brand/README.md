@@ -1,6 +1,6 @@
 # TAC Solutions: Logo und Farben
 
-Standard-Theme ist **Marine und Grellgelb** (`marine-grellgelb`). Neun weitere Themes liegen fertig bereit.
+Standard-Theme ist **Marine und Grellgelb** (`marine-grellgelb`). Zehn weitere Themes liegen fertig bereit.
 
 ## Einbau
 
@@ -17,7 +17,7 @@ Theme und Modus stehen als Attribute am `<html>`-Element oder an jedem anderen E
 <html lang="de" data-tac-theme="marine-grellgelb" data-tac-mode="light">
 ```
 
-- `data-tac-theme`: `gelb-lila`, `marine-gelb`, `marine-grellgelb`, `elektroblau`, `giftgruen`, `ultraviolett`, `textmarker`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`
+- `data-tac-theme`: `gelb-lila`, `marine-gelb`, `marine-grellgelb`, `elektroblau`, `giftgruen`, `ultraviolett`, `textmarker`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`, `papier-schwarz`
 - `data-tac-mode`: `light` (lauter Grund), `dark` (dunkler Grund), `auto` (folgt dem Betriebssystem)
 
 Wechsel zur Laufzeit:

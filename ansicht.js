@@ -11,6 +11,7 @@
     'orange-nachtblau': ['Orange und Nachtblau', 'Orange and midnight blue'],
     'magenta-nachtblau': ['Magenta und Nachtblau', 'Magenta and midnight blue'],
     'rosa-kobalt': ['Rosa und Kobalt', 'Pink and cobalt'],
+    'papier-schwarz': ['Papier und Schwarz', 'Paper and black'],
   };
   const wurzel = document.documentElement;
   const geraet = matchMedia('(prefers-color-scheme: dark)');

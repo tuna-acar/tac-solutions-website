@@ -53,3 +53,8 @@
 [data-tac-theme="rosa-kobalt"] { --tac-ground: #FFB8DC; --tac-mark: #1400C8; --tac-surface: #FFFFFF; --tac-on-surface: #1400C8; }
 [data-tac-theme="rosa-kobalt"][data-tac-mode="dark"] { --tac-ground: #1400C8; --tac-mark: #FFB8DC; --tac-surface: #2B1ACE; --tac-on-surface: #FFFFFF; }
 @media (prefers-color-scheme: dark) { [data-tac-theme="rosa-kobalt"][data-tac-mode="auto"] { --tac-ground: #1400C8; --tac-mark: #FFB8DC; --tac-surface: #2B1ACE; --tac-on-surface: #FFFFFF; } }
+
+/* Papier und Schwarz */
+[data-tac-theme="papier-schwarz"] { --tac-ground: #F3EFE6; --tac-mark: #111111; --tac-surface: #FFFFFF; --tac-on-surface: #111111; }
+[data-tac-theme="papier-schwarz"][data-tac-mode="dark"] { --tac-ground: #111111; --tac-mark: #F3EFE6; --tac-surface: #292929; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { [data-tac-theme="papier-schwarz"][data-tac-mode="auto"] { --tac-ground: #111111; --tac-mark: #F3EFE6; --tac-surface: #292929; --tac-on-surface: #FFFFFF; } }
