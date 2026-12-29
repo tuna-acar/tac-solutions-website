@@ -43,7 +43,7 @@ h1 span, .role span, .what span { display: block; }
 .roles-text { padding-block: clamp(44px, 5vw, 68px); margin-right: calc(var(--a) * .60674); }
 /* so eng wie „Founder. Investor. Builder.“ im Fuß */
 .role { display: flex; align-items: center; }
-.role h2 { flex: none; width: 3.75em; white-space: nowrap; font-size: clamp(3.1rem, 4.6vw, 3.7rem); line-height: 1.12; letter-spacing: -.03em; }
+.role h2 { flex: none; width: 3.65em; white-space: nowrap; font-size: clamp(3.1rem, 4.6vw, 3.7rem); line-height: 1.12; letter-spacing: -.03em; }
 .role p { flex: 1; padding-right: 20px; font-size: clamp(16px, 1.5vw, 19px); line-height: 1.3; }
 
 
