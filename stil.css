@@ -87,6 +87,8 @@ h1 span, .role span, .what span { display: block; }
   .address { padding-bottom: 32px; }
   .up svg { width: clamp(124px, 36vw, 300px); }
 }
+/* sehr schmale Handys: jede Zeile neben dem Pfeil soll ganz bleiben */
+@media (max-width: 340px) { .role p { font-size: 15px; padding-right: 0; } }
 
 /* Ergänzt: Logo als Link, Umschalter */
 .top .home { display: block; padding-block: 0; }
