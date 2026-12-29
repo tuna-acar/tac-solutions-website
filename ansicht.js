@@ -64,7 +64,7 @@
       k.dataset.farben = id;
       k.title = deutsch ? name : english;
       k.setAttribute('aria-label', k.title);
-      k.innerHTML = `<span data-tac-theme="${id}"><svg viewBox="454 0 712 700" aria-hidden="true" fill="currentColor"><path d="M454 700L687 0L933 0L1166 700L886 700L886 448L1002 448L810 190L618 448L734 448L734 700Z"/></svg></span>`;
+      k.innerHTML = `<span data-tac-theme="${id}"${id === 'rot-weiss' ? ' data-tac-mode="dark"' : ''}><svg viewBox="454 0 712 700" aria-hidden="true" fill="currentColor"><path d="M454 700L687 0L933 0L1166 700L886 700L886 448L1002 448L810 190L618 448L734 448L734 700Z"/></svg></span>`;
       k.addEventListener('click', () => { farben = id; merken('farben', id === STANDARD ? null : id); zeigen(); });
       leiste.append(k);
     }

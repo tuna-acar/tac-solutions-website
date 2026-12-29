@@ -91,6 +91,8 @@ h1 span, .role span, .what span { display: block; }
 .switches button:focus-visible { outline: 3px solid currentColor; }
 /* Farbauswahl: je Theme ein A in seinen Farben */
 .palette { position: absolute; z-index: 5; top: calc(100% + 18px); right: -4px; display: grid; grid-template-columns: repeat(5, 40px); gap: 8px; padding: 10px; background: var(--tac-mark); color: var(--tac-ground); box-shadow: 0 0 0 6px var(--tac-ground); }
+/* bei Rot und Weiß immer weiß, damit Gelb und Orange nicht auf Rot liegen */
+html[data-tac-theme="rot-weiss"] .palette { background: var(--tac-surface); color: var(--tac-on-surface); box-shadow: 0 0 0 6px var(--tac-on-surface); }
 .palette button { padding: 3px; border: 3px solid transparent; background: none; color: inherit; cursor: pointer; }
 .palette button[aria-pressed="true"] { border-color: currentColor; }
 .palette span { display: block; padding: 9px 4px 0; background: var(--tac-ground); color: var(--tac-mark); box-shadow: 0 0 0 1px var(--tac-mark); }
@@ -135,7 +137,7 @@ h1 span, .role span, .what span { display: block; }
 html { --auf-ground: none; --auf-mark: invert(1); }
 html[data-tac-mode="dark"] { --auf-ground: invert(1); --auf-mark: none; }
 @media (prefers-color-scheme: dark) { html[data-tac-mode="auto"] { --auf-ground: invert(1); --auf-mark: none; } }
-/* Diese beiden haben auch in der hellen Ansicht einen dunklen Grund */
-html:is([data-tac-theme="ultraviolett"], [data-tac-theme="rot-weiss"]) { --auf-ground: invert(1); --auf-mark: none; }
+/* Ultraviolett hat auch in der hellen Ansicht einen dunklen Grund */
+html[data-tac-theme="ultraviolett"] { --auf-ground: invert(1); --auf-mark: none; }
 .in img { filter: var(--auf-ground); }
 .on-mark .in img { filter: var(--auf-mark); }

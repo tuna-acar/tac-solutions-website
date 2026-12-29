@@ -36,7 +36,7 @@ document.documentElement.dataset.tacMode = 'dark';
 | `--tac-surface` | ruhige Fläche für lange Texte |
 | `--tac-on-surface` | Text auf `--tac-surface` |
 
-Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface` auf `surface` vorgesehen. Alle diese Paare haben mindestens 6:1 Kontrast, nur Rot und Weiß liegt in der hellen Ansicht bei 4,9:1.
+Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface` auf `surface` vorgesehen. Alle diese Paare haben mindestens 6:1 Kontrast, nur Rot und Weiß liegt bei 4,9:1, weil es das Rot der türkischen Flagge ist (#E30A17).
 
 ## Logo
 
