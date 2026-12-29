@@ -5,13 +5,11 @@
   const THEMES = {
     'marine-grellgelb': ['Marine und Grellgelb', 'Navy and neon yellow'],
     'marine-gelb': ['Marine und Gelb', 'Navy and yellow'],
-    'gelb-lila': ['Gelb auf Lila', 'Yellow and purple'],
     'ultraviolett': ['Ultraviolett', 'Ultraviolet'],
     'giftgruen': ['Giftgrün', 'Toxic green'],
     'textmarker': ['Textmarker', 'Highlighter'],
     'orange-nachtblau': ['Orange und Nachtblau', 'Orange and midnight blue'],
     'magenta-nachtblau': ['Magenta und Nachtblau', 'Magenta and midnight blue'],
-    'mint-tannengruen': ['Mint und Tannengrün', 'Mint and pine green'],
     'tuerkis-pflaume': ['Türkis und Pflaume', 'Turquoise and plum'],
   };
   const wurzel = document.documentElement;

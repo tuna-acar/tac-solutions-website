@@ -90,7 +90,7 @@ h1 span, .role span, .what span { display: block; }
 .mode:hover svg { transform: rotate(180deg); }
 .switches button:focus-visible { outline: 3px solid currentColor; }
 /* Farbauswahl: je Theme ein A in seinen Farben */
-.palette { position: absolute; z-index: 5; top: calc(100% + 18px); right: -4px; display: grid; grid-template-columns: repeat(5, 40px); gap: 8px; padding: 10px; background: var(--tac-mark); color: var(--tac-ground); box-shadow: 0 0 0 6px var(--tac-ground); }
+.palette { position: absolute; z-index: 5; top: calc(100% + 18px); right: -4px; display: grid; grid-template-columns: repeat(4, 40px); gap: 8px; padding: 10px; background: var(--tac-mark); color: var(--tac-ground); box-shadow: 0 0 0 6px var(--tac-ground); }
 .palette button { padding: 3px; border: 3px solid transparent; background: none; color: inherit; cursor: pointer; }
 .palette button[aria-pressed="true"] { border-color: currentColor; }
 .palette span { display: block; padding: 9px 4px 0; background: var(--tac-ground); color: var(--tac-mark); box-shadow: 0 0 0 1px var(--tac-mark); }
