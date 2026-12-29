@@ -43,7 +43,7 @@ Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface`
 | Datei | Einsatz |
 |---|---|
 | `src/logo.svg` | gestapelt, folgt dem Theme |
-| `src/logo-line.svg` | einzeilig für Kopfzeilen, folgt dem Theme |
+| `src/logo-line.svg` | einzeilig für Kopfzeilen, SOLUTIONS läuft aus dem C heraus, folgt dem Theme. Ab 30 Pixel Höhe, darunter das A allein |
 | `src/icon.svg` | nur das A, folgt dem Theme |
 | `logo/<theme>/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
 | `logo/mono/` | Schwarz und Weiß, für Verträge auch als PDF und PNG |
