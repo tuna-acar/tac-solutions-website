@@ -165,6 +165,21 @@
         "surface": "#292929",
         "onSurface": "#FFFFFF"
       }
+    },
+    "rot-weiss": {
+      "name": "Rot und Weiß",
+      "light": {
+        "ground": "#E30A17",
+        "mark": "#FFFFFF",
+        "surface": "#FFFFFF",
+        "onSurface": "#6B0008"
+      },
+      "dark": {
+        "ground": "#6B0008",
+        "mark": "#FFFFFF",
+        "surface": "#7A1A21",
+        "onSurface": "#FFFFFF"
+      }
     }
   }
 }

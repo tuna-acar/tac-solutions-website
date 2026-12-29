@@ -2,16 +2,18 @@
 // Gemerkt wird nur eine abweichende Auswahl, und nur im Browser des Besuchers. Die Farben selbst stehen in brand/themes.css.
 {
   const STANDARD = 'marine-grellgelb';
+  // Reihenfolge = zwei Reihen zu fünf. Rot steht nie neben Gelb oder Orange (Markenregel).
   const THEMES = {
     'marine-grellgelb': ['Marine und Grellgelb', 'Navy and neon yellow'],
     'marine-gelb': ['Marine und Gelb', 'Navy and yellow'],
-    'ultraviolett': ['Ultraviolett', 'Ultraviolet'],
-    'giftgruen': ['Giftgrün', 'Toxic green'],
     'textmarker': ['Textmarker', 'Highlighter'],
+    'giftgruen': ['Giftgrün', 'Toxic green'],
+    'papier-schwarz': ['Papier und Schwarz', 'Paper and black'],
     'orange-nachtblau': ['Orange und Nachtblau', 'Orange and midnight blue'],
     'magenta-nachtblau': ['Magenta und Nachtblau', 'Magenta and midnight blue'],
+    'ultraviolett': ['Ultraviolett', 'Ultraviolet'],
     'rosa-kobalt': ['Rosa und Kobalt', 'Pink and cobalt'],
-    'papier-schwarz': ['Papier und Schwarz', 'Paper and black'],
+    'rot-weiss': ['Rot und Weiß', 'Red and white'],
   };
   const wurzel = document.documentElement;
   const geraet = matchMedia('(prefers-color-scheme: dark)');
