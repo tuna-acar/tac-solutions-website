@@ -1,6 +1,6 @@
 # TAC Solutions: Logo und Farben
 
-Standard-Theme ist **Marine und Gelb** (`marine-gelb`). Elf weitere Themes liegen fertig bereit.
+Standard-Theme ist **Marine und Gelb** (`marine-gelb`). Neun weitere stehen in der Farbauswahl der Website.
 
 ## Einbau
 
@@ -17,7 +17,7 @@ Theme und Modus stehen als Attribute am `<html>`-Element oder an jedem anderen E
 <html lang="de" data-tac-theme="marine-gelb" data-tac-mode="light">
 ```
 
-- `data-tac-theme`: `gelb-lila`, `marine-gelb`, `marine-grellgelb`, `elektroblau`, `giftgruen`, `ultraviolett`, `textmarker`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`, `papier-schwarz`, `rot-weiss`
+- `data-tac-theme`: `marine-gelb`, `marine-grellgelb`, `giftgruen`, `ultraviolett`, `textmarker`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`, `papier-schwarz`, `rot-weiss`
 - `data-tac-mode`: `light` (lauter Grund), `dark` (dunkler Grund), `auto` (folgt dem Betriebssystem)
 
 Wechsel zur Laufzeit:
@@ -45,9 +45,10 @@ Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface`
 | `src/logo.svg` | gestapelt, folgt dem Theme |
 | `src/logo-line.svg` | einzeilig für Kopfzeilen, SOLUTIONS läuft aus dem C heraus, folgt dem Theme. Ab 30 Pixel Höhe, darunter das A allein |
 | `src/icon.svg` | nur das A, folgt dem Theme |
-| `logo/<theme>/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
+| `logo/marine-gelb/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
 | `logo/mono/` | Schwarz und Weiß, für Verträge auch als PDF und PNG |
-| `icons/<theme>/` | Favicon, Apple Touch Icon, 192 und 512 Pixel |
+| `icons/<theme>/` | Favicon und Apple Touch Icon |
+| `icons/marine-gelb/` | dazu das App-Symbol als SVG und mit 512 Pixeln, für Profile und Konten |
 
 Die Dateien aus `src/` folgen dem Theme nur, wenn das SVG **inline** im HTML steht oder als Komponente eingebunden ist. In einem `<img>` gelten CSS-Variablen nicht, dort bitte die festen Dateien aus `logo/` nehmen.
 
@@ -63,6 +64,5 @@ Der Pfeil im A ist immer eine Aussparung. Er zeigt den Hintergrund und bekommt n
 ## Farben ändern oder Theme ergänzen
 
 1. `themes.json` bearbeiten.
-2. `node build.mjs` ausführen. Das Skript schreibt `themes.css`, `demo.html`, `logo/` und `icons/` neu.
-
-`demo.html` zeigt alle Themes im Browser.
+2. `node build.mjs` ausführen. Das Skript schreibt `themes.css`, `logo/` und `icons/` neu.
+3. Ein neues Theme auch in `ansicht.js` eintragen, sonst fehlt es in der Farbauswahl.

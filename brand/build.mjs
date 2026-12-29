@@ -1,4 +1,4 @@
-// Erzeugt themes.css, demo.html, alle festen SVG-Dateien und die App-Symbole aus themes.json und src/.
+// Erzeugt themes.css, die Browser-Symbole aller Themes und die festen Logo-Dateien des Standard-Themes aus themes.json und src/.
 // Aufruf: node build.mjs     Keine Abhängigkeiten. PNG, ICO und PDF nur, wenn rsvg-convert installiert ist.
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -34,24 +34,18 @@ const put = (path, data) => { mkdirSync(dirname(at(path)), { recursive: true });
 
 for (const d of ['logo', 'icons']) rmSync(at(d), { recursive: true, force: true });
 for (const [id, t] of Object.entries(themes)) {
-  for (const mode of ['light', 'dark']) {
-    const { ground, mark } = t[mode];
-    put(`logo/${id}/logo-${mode}.svg`, fix(src.logo, { mark }));
-    put(`logo/${id}/logo-line-${mode}.svg`, fix(src['logo-line'], { mark }));
-    put(`icons/${id}/icon-${mode}.svg`, fix(src.icon, { ground, mark }));
-  }
   put(`icons/${id}/favicon.svg`, fix(src.favicon, t.light));
+  put(`icons/${id}/icon.svg`, fix(src.icon, t.light));      // Vorlage für die PNG-Dateien, bleibt nur beim Standard
+}
+for (const mode of ['light', 'dark']) {
+  const { mark } = themes[standard][mode];
+  put(`logo/${standard}/logo-${mode}.svg`, fix(src.logo, { mark }));
+  put(`logo/${standard}/logo-line-${mode}.svg`, fix(src['logo-line'], { mark }));
 }
 for (const [name, mark] of [['black', '#000000'], ['white', '#FFFFFF']]) {
   put(`logo/mono/logo-${name}.svg`, fix(src.logo, { mark }));
   put(`logo/mono/logo-line-${name}.svg`, fix(src['logo-line'], { mark }));
 }
-
-// ---------- demo.html
-const inline = svg => svg.trim().replace(/\n\s*/g, '');
-const buttons = Object.entries(themes).map(([id, t]) => `<button type="button" data-theme="${id}" aria-pressed="${id === standard}">${t.name}</button>`).join('');
-const parts = { default: standard, buttons, logo: inline(src.logo), 'logo-line': inline(src['logo-line']), icon: inline(src.icon) };
-put('demo.html', readFileSync(at('src/demo.html'), 'utf8').replace(/<!--.*?-->\n?/g, '').replace(/\{\{([\w-]+)\}\}/g, (_, k) => parts[k]));
 
 // ---------- PNG, ICO, PDF
 const render = (svg, out, ...args) => execFileSync('rsvg-convert', [...args, '-o', at(out), at(svg)]);
@@ -70,15 +64,15 @@ const ico = pngs => {                                    // ICO-Datei mit eingeb
   return Buffer.concat([head, ...pngs.map(p => p[1])]);
 };
 for (const id of Object.keys(themes)) {
-  const dir = `icons/${id}`, icon = `${dir}/icon-light.svg`;
+  const dir = `icons/${id}`, icon = `${dir}/icon.svg`;
   render(icon, `${dir}/apple-touch-icon.png`, '-w', '180');
-  render(icon, `${dir}/icon-192.png`, '-w', '192');
-  render(icon, `${dir}/icon-512.png`, '-w', '512');
+  if (id === standard) render(icon, `${dir}/icon-512.png`, '-w', '512');
   const sizes = [[16, `${dir}/favicon.svg`], [32, `${dir}/favicon.svg`], [48, icon]].map(([size, svg]) => {
     render(svg, `${dir}/tmp.png`, '-w', String(size));
     return [size, readFileSync(at(dir, 'tmp.png'))];
   });
   writeFileSync(at(dir, 'favicon.ico'), ico(sizes)); rmSync(at(dir, 'tmp.png'));
+  if (id !== standard) rmSync(at(icon));
 }
 for (const n of ['logo', 'logo-line']) {
   render(`logo/mono/${n}-black.svg`, `logo/mono/${n}-black.png`, '-w', '2400');

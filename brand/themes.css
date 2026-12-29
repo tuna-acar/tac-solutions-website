@@ -4,11 +4,6 @@
 :root[data-tac-mode="dark"] { --tac-ground: #0B1F52; --tac-mark: #FFDD00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; }
 @media (prefers-color-scheme: dark) { :root[data-tac-mode="auto"] { --tac-ground: #0B1F52; --tac-mark: #FFDD00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; } }
 
-/* Gelb auf Lila */
-[data-tac-theme="gelb-lila"] { --tac-ground: #FFD21A; --tac-mark: #5200C2; --tac-surface: #FFFFFF; --tac-on-surface: #3A0090; }
-[data-tac-theme="gelb-lila"][data-tac-mode="dark"] { --tac-ground: #3A0090; --tac-mark: #FFD21A; --tac-surface: #4E1A9B; --tac-on-surface: #FFFFFF; }
-@media (prefers-color-scheme: dark) { [data-tac-theme="gelb-lila"][data-tac-mode="auto"] { --tac-ground: #3A0090; --tac-mark: #FFD21A; --tac-surface: #4E1A9B; --tac-on-surface: #FFFFFF; } }
-
 /* Marine und Gelb */
 [data-tac-theme="marine-gelb"] { --tac-ground: #FFDD00; --tac-mark: #0B1F52; --tac-surface: #FFFFFF; --tac-on-surface: #0B1F52; }
 [data-tac-theme="marine-gelb"][data-tac-mode="dark"] { --tac-ground: #0B1F52; --tac-mark: #FFDD00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; }
@@ -18,11 +13,6 @@
 [data-tac-theme="marine-grellgelb"] { --tac-ground: #F6FF00; --tac-mark: #0B1F52; --tac-surface: #FFFFFF; --tac-on-surface: #0B1F52; }
 [data-tac-theme="marine-grellgelb"][data-tac-mode="dark"] { --tac-ground: #0B1F52; --tac-mark: #F6FF00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; }
 @media (prefers-color-scheme: dark) { [data-tac-theme="marine-grellgelb"][data-tac-mode="auto"] { --tac-ground: #0B1F52; --tac-mark: #F6FF00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; } }
-
-/* Elektroblau */
-[data-tac-theme="elektroblau"] { --tac-ground: #0A2BFF; --tac-mark: #FFFFFF; --tac-surface: #FFFFFF; --tac-on-surface: #06104F; }
-[data-tac-theme="elektroblau"][data-tac-mode="dark"] { --tac-ground: #06104F; --tac-mark: #4FE3FF; --tac-surface: #1F2861; --tac-on-surface: #FFFFFF; }
-@media (prefers-color-scheme: dark) { [data-tac-theme="elektroblau"][data-tac-mode="auto"] { --tac-ground: #06104F; --tac-mark: #4FE3FF; --tac-surface: #1F2861; --tac-on-surface: #FFFFFF; } }
 
 /* Giftgrün */
 [data-tac-theme="giftgruen"] { --tac-ground: #00E06E; --tac-mark: #2B0068; --tac-surface: #FFFFFF; --tac-on-surface: #2B0068; }

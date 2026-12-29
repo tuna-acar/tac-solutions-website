@@ -1,21 +1,6 @@
 {
   "default": "marine-gelb",
   "themes": {
-    "gelb-lila": {
-      "name": "Gelb auf Lila",
-      "light": {
-        "ground": "#FFD21A",
-        "mark": "#5200C2",
-        "surface": "#FFFFFF",
-        "onSurface": "#3A0090"
-      },
-      "dark": {
-        "ground": "#3A0090",
-        "mark": "#FFD21A",
-        "surface": "#4E1A9B",
-        "onSurface": "#FFFFFF"
-      }
-    },
     "marine-gelb": {
       "name": "Marine und Gelb",
       "light": {
@@ -43,21 +28,6 @@
         "ground": "#0B1F52",
         "mark": "#F6FF00",
         "surface": "#233563",
-        "onSurface": "#FFFFFF"
-      }
-    },
-    "elektroblau": {
-      "name": "Elektroblau",
-      "light": {
-        "ground": "#0A2BFF",
-        "mark": "#FFFFFF",
-        "surface": "#FFFFFF",
-        "onSurface": "#06104F"
-      },
-      "dark": {
-        "ground": "#06104F",
-        "mark": "#4FE3FF",
-        "surface": "#1F2861",
         "onSurface": "#FFFFFF"
       }
     },
