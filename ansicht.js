@@ -1,11 +1,11 @@
 // Farben und helle oder dunkle Ansicht. Ohne Auswahl gelten das Standard-Theme und die Einstellung des Geräts.
 // Gemerkt wird nur eine abweichende Auswahl, und nur im Browser des Besuchers. Die Farben selbst stehen in brand/themes.css.
 {
-  const STANDARD = 'marine-grellgelb';
+  const STANDARD = 'marine-gelb';
   // Reihenfolge = zwei Reihen zu fünf. Rot steht nie neben Gelb oder Orange (Markenregel).
   const THEMES = {
-    'marine-grellgelb': ['Marine und Grellgelb', 'Navy and neon yellow'],
     'marine-gelb': ['Marine und Gelb', 'Navy and yellow'],
+    'marine-grellgelb': ['Marine und Grellgelb', 'Navy and neon yellow'],
     'textmarker': ['Textmarker', 'Highlighter'],
     'giftgruen': ['Giftgrün', 'Toxic green'],
     'papier-schwarz': ['Papier und Schwarz', 'Paper and black'],

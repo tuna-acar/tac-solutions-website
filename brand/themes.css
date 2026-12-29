@@ -1,8 +1,8 @@
 /* Automatisch erzeugt aus themes.json. Nicht von Hand ändern, sondern: node build.mjs */
 
-:root { --tac-ground: #F6FF00; --tac-mark: #0B1F52; --tac-surface: #FFFFFF; --tac-on-surface: #0B1F52; }
-:root[data-tac-mode="dark"] { --tac-ground: #0B1F52; --tac-mark: #F6FF00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; }
-@media (prefers-color-scheme: dark) { :root[data-tac-mode="auto"] { --tac-ground: #0B1F52; --tac-mark: #F6FF00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; } }
+:root { --tac-ground: #FFDD00; --tac-mark: #0B1F52; --tac-surface: #FFFFFF; --tac-on-surface: #0B1F52; }
+:root[data-tac-mode="dark"] { --tac-ground: #0B1F52; --tac-mark: #FFDD00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { :root[data-tac-mode="auto"] { --tac-ground: #0B1F52; --tac-mark: #FFDD00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; } }
 
 /* Gelb auf Lila */
 [data-tac-theme="gelb-lila"] { --tac-ground: #FFD21A; --tac-mark: #5200C2; --tac-surface: #FFFFFF; --tac-on-surface: #3A0090; }
