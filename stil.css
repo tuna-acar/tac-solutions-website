@@ -81,7 +81,7 @@ h1 span, .role span, .what span { display: block; }
   .role h2 { font-size: 2.6rem; }
   .punch { font-size: clamp(1.2rem, 5.9vw, 2.4rem); }
   .role p { margin-top: 2px; padding-right: 8px; line-height: 1.35; font-size: clamp(16px, 4.1vw, 19px); text-wrap: balance; }
-  .foot { grid-template: "what touch" auto "nav up" auto "address up" 1fr / minmax(0, 1fr) auto; gap: 36px 20px; }
+  .foot { grid-template: "what touch" auto "nav nav" auto "address up" 1fr / minmax(0, 1fr) auto; gap: 36px 20px; }
   .what { font-size: clamp(1.9rem, 8.6vw, 3.6rem); }
   .touch { align-self: start; padding: 6px 0 0; }
   .address { padding-bottom: 32px; }
