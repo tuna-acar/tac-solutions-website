@@ -81,11 +81,20 @@ h1 span, .role span, .what span { display: block; }
 
 /* Ergänzt: Logo als Link, Umschalter */
 .top .home { display: block; padding-block: 0; }
-.mode { margin: -10px; padding: 10px; border: 0; background: none; color: inherit; cursor: pointer; }
-.mode[hidden] { display: none; }
-.mode svg { width: 24px; }
+.switches { position: relative; display: flex; gap: 20px; }
+.switches > button { margin: -10px; padding: 10px; border: 0; background: none; color: inherit; cursor: pointer; }
+.switches [hidden] { display: none; }
+.switches > button svg { width: 24px; }
 .mode:hover svg { transform: rotate(180deg); }
-.mode:focus-visible { outline: 3px solid currentColor; }
+.switches button:focus-visible { outline: 3px solid currentColor; }
+/* Farbauswahl: je Theme ein A in seinen Farben */
+.palette { position: absolute; z-index: 5; top: calc(100% + 18px); right: -4px; display: grid; grid-template-columns: repeat(7, 40px); gap: 8px; padding: 10px; background: var(--tac-mark); color: var(--tac-ground); }
+.palette button { padding: 3px; border: 3px solid transparent; background: none; color: inherit; cursor: pointer; }
+.palette button[aria-pressed="true"] { border-color: currentColor; }
+.palette span { display: block; padding: 9px 4px 0; background: var(--tac-ground); color: var(--tac-mark); box-shadow: 0 0 0 1px var(--tac-mark); }
+.palette button:hover span { transform: translateY(-2px); }
+.palette svg { width: 100%; }
+@media (max-width: 380px) { .palette { grid-template-columns: repeat(4, 44px); } }
 @media (max-width: 360px) { .top .home svg { width: 160px; } }
 
 /* Unterseiten: wie die Startseite, nur mit kleinerem A. Der Pfeil läuft neben dem Text bis zum Fuß.
@@ -125,5 +134,7 @@ h1 span, .role span, .what span { display: block; }
 html { --auf-ground: none; --auf-mark: invert(1); }
 html[data-tac-mode="dark"] { --auf-ground: invert(1); --auf-mark: none; }
 @media (prefers-color-scheme: dark) { html[data-tac-mode="auto"] { --auf-ground: invert(1); --auf-mark: none; } }
+/* diese beiden haben auch in der hellen Ansicht einen dunklen Grund */
+html:is([data-tac-theme="elektroblau"], [data-tac-theme="ultraviolett"]) { --auf-ground: invert(1); --auf-mark: none; }
 .in img { filter: var(--auf-ground); }
 .on-mark .in img { filter: var(--auf-mark); }
