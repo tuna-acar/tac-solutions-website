@@ -1,8 +1,8 @@
 /* Automatisch erzeugt aus themes.json. Nicht von Hand ändern, sondern: node build.mjs */
 
-:root { --tac-ground: #FFDD00; --tac-mark: #0B1F52; --tac-surface: #FFFFFF; --tac-on-surface: #0B1F52; }
-:root[data-tac-mode="dark"] { --tac-ground: #0B1F52; --tac-mark: #FFDD00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; }
-@media (prefers-color-scheme: dark) { :root[data-tac-mode="auto"] { --tac-ground: #0B1F52; --tac-mark: #FFDD00; --tac-surface: #233563; --tac-on-surface: #FFFFFF; } }
+:root { --tac-ground: #F3EFE6; --tac-mark: #111111; --tac-surface: #FFFFFF; --tac-on-surface: #111111; }
+:root[data-tac-mode="dark"] { --tac-ground: #111111; --tac-mark: #F3EFE6; --tac-surface: #292929; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { :root[data-tac-mode="auto"] { --tac-ground: #111111; --tac-mark: #F3EFE6; --tac-surface: #292929; --tac-on-surface: #FFFFFF; } }
 
 /* Marine und Gelb */
 [data-tac-theme="marine-gelb"] { --tac-ground: #FFDD00; --tac-mark: #0B1F52; --tac-surface: #FFFFFF; --tac-on-surface: #0B1F52; }

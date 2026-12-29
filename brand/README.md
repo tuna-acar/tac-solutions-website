@@ -1,20 +1,20 @@
 # TAC Solutions: Logo und Farben
 
-Standard-Theme ist **Marine und Gelb** (`marine-gelb`). Neun weitere stehen in der Farbauswahl der Website.
+Standard-Theme ist **Papier und Schwarz** (`papier-schwarz`). Neun weitere stehen in der Farbauswahl der Website.
 
 ## Einbau
 
 ```html
 <link rel="stylesheet" href="/brand/themes.css">
-<link rel="icon" href="/brand/icons/marine-gelb/favicon.ico" sizes="32x32">
-<link rel="icon" href="/brand/icons/marine-gelb/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/brand/icons/marine-gelb/apple-touch-icon.png">
+<link rel="icon" href="/brand/icons/papier-schwarz/favicon.ico" sizes="32x32">
+<link rel="icon" href="/brand/icons/papier-schwarz/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/brand/icons/papier-schwarz/apple-touch-icon.png">
 ```
 
 Theme und Modus stehen als Attribute am `<html>`-Element oder an jedem anderen Element:
 
 ```html
-<html lang="de" data-tac-theme="marine-gelb" data-tac-mode="light">
+<html lang="de" data-tac-theme="papier-schwarz" data-tac-mode="light">
 ```
 
 - `data-tac-theme`: `marine-gelb`, `marine-grellgelb`, `giftgruen`, `ultraviolett`, `textmarker`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`, `papier-schwarz`, `rot-weiss`
@@ -23,7 +23,7 @@ Theme und Modus stehen als Attribute am `<html>`-Element oder an jedem anderen E
 Wechsel zur Laufzeit:
 
 ```js
-document.documentElement.dataset.tacTheme = 'marine-gelb';
+document.documentElement.dataset.tacTheme = 'papier-schwarz';
 document.documentElement.dataset.tacMode = 'dark';
 ```
 
@@ -44,10 +44,10 @@ Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface`
 |---|---|
 | `src/logo.svg` | das Logo: SOLUTIONS steht unter TAC, folgt dem Theme |
 | `src/icon.svg` | nur das A, folgt dem Theme |
-| `logo/marine-gelb/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
+| `logo/papier-schwarz/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
 | `logo/mono/` | Schwarz und Weiß, für Verträge auch als PDF und PNG |
 | `icons/<theme>/` | Favicon und Apple Touch Icon |
-| `icons/marine-gelb/` | dazu das App-Symbol als SVG und mit 512 Pixeln, für Profile und Konten |
+| `icons/papier-schwarz/` | dazu das App-Symbol als SVG und mit 512 Pixeln, für Profile und Konten |
 
 Die Dateien aus `src/` folgen dem Theme nur, wenn das SVG **inline** im HTML steht oder als Komponente eingebunden ist. In einem `<img>` gelten CSS-Variablen nicht, dort bitte die festen Dateien aus `logo/` nehmen.
 

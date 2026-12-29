@@ -1,7 +1,7 @@
 // Farben und helle oder dunkle Ansicht. Ohne Auswahl gelten das Standard-Theme und die Einstellung des Geräts.
 // Gemerkt wird nur eine abweichende Auswahl, und nur im Browser des Besuchers. Die Farben selbst stehen in brand/themes.css.
 {
-  const STANDARD = 'marine-gelb';
+  const STANDARD = 'papier-schwarz';
   // Reihenfolge = zwei Reihen zu fünf. Rot steht nie neben Gelb oder Orange (Markenregel).
   const THEMES = {
     'marine-gelb': ['Marine und Gelb', 'Navy and yellow'],
