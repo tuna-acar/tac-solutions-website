@@ -38,3 +38,23 @@
 [data-tac-theme="textmarker"] { --tac-ground: #E2F03A; --tac-mark: #17190C; --tac-surface: #FFFFFF; --tac-on-surface: #17190C; }
 [data-tac-theme="textmarker"][data-tac-mode="dark"] { --tac-ground: #17190C; --tac-mark: #E2F03A; --tac-surface: #2E3024; --tac-on-surface: #FFFFFF; }
 @media (prefers-color-scheme: dark) { [data-tac-theme="textmarker"][data-tac-mode="auto"] { --tac-ground: #17190C; --tac-mark: #E2F03A; --tac-surface: #2E3024; --tac-on-surface: #FFFFFF; } }
+
+/* Orange und Nachtblau */
+[data-tac-theme="orange-nachtblau"] { --tac-ground: #FF7A00; --tac-mark: #140B33; --tac-surface: #FFFFFF; --tac-on-surface: #140B33; }
+[data-tac-theme="orange-nachtblau"][data-tac-mode="dark"] { --tac-ground: #140B33; --tac-mark: #FF7A00; --tac-surface: #2C2347; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { [data-tac-theme="orange-nachtblau"][data-tac-mode="auto"] { --tac-ground: #140B33; --tac-mark: #FF7A00; --tac-surface: #2C2347; --tac-on-surface: #FFFFFF; } }
+
+/* Magenta und Nachtblau */
+[data-tac-theme="magenta-nachtblau"] { --tac-ground: #FF5FA2; --tac-mark: #12093A; --tac-surface: #FFFFFF; --tac-on-surface: #12093A; }
+[data-tac-theme="magenta-nachtblau"][data-tac-mode="dark"] { --tac-ground: #12093A; --tac-mark: #FF5FA2; --tac-surface: #2A224E; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { [data-tac-theme="magenta-nachtblau"][data-tac-mode="auto"] { --tac-ground: #12093A; --tac-mark: #FF5FA2; --tac-surface: #2A224E; --tac-on-surface: #FFFFFF; } }
+
+/* Mint und Tannengrün */
+[data-tac-theme="mint-tannengruen"] { --tac-ground: #9DFFD0; --tac-mark: #00382B; --tac-surface: #FFFFFF; --tac-on-surface: #00382B; }
+[data-tac-theme="mint-tannengruen"][data-tac-mode="dark"] { --tac-ground: #00382B; --tac-mark: #9DFFD0; --tac-surface: #1A4C40; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { [data-tac-theme="mint-tannengruen"][data-tac-mode="auto"] { --tac-ground: #00382B; --tac-mark: #9DFFD0; --tac-surface: #1A4C40; --tac-on-surface: #FFFFFF; } }
+
+/* Türkis und Pflaume */
+[data-tac-theme="tuerkis-pflaume"] { --tac-ground: #00E5D4; --tac-mark: #3B0A45; --tac-surface: #FFFFFF; --tac-on-surface: #3B0A45; }
+[data-tac-theme="tuerkis-pflaume"][data-tac-mode="dark"] { --tac-ground: #3B0A45; --tac-mark: #00E5D4; --tac-surface: #4F2258; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { [data-tac-theme="tuerkis-pflaume"][data-tac-mode="auto"] { --tac-ground: #3B0A45; --tac-mark: #00E5D4; --tac-surface: #4F2258; --tac-on-surface: #FFFFFF; } }

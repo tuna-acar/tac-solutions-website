@@ -105,6 +105,66 @@
         "surface": "#2E3024",
         "onSurface": "#FFFFFF"
       }
+    },
+    "orange-nachtblau": {
+      "name": "Orange und Nachtblau",
+      "light": {
+        "ground": "#FF7A00",
+        "mark": "#140B33",
+        "surface": "#FFFFFF",
+        "onSurface": "#140B33"
+      },
+      "dark": {
+        "ground": "#140B33",
+        "mark": "#FF7A00",
+        "surface": "#2C2347",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "magenta-nachtblau": {
+      "name": "Magenta und Nachtblau",
+      "light": {
+        "ground": "#FF5FA2",
+        "mark": "#12093A",
+        "surface": "#FFFFFF",
+        "onSurface": "#12093A"
+      },
+      "dark": {
+        "ground": "#12093A",
+        "mark": "#FF5FA2",
+        "surface": "#2A224E",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "mint-tannengruen": {
+      "name": "Mint und Tannengrün",
+      "light": {
+        "ground": "#9DFFD0",
+        "mark": "#00382B",
+        "surface": "#FFFFFF",
+        "onSurface": "#00382B"
+      },
+      "dark": {
+        "ground": "#00382B",
+        "mark": "#9DFFD0",
+        "surface": "#1A4C40",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "tuerkis-pflaume": {
+      "name": "Türkis und Pflaume",
+      "light": {
+        "ground": "#00E5D4",
+        "mark": "#3B0A45",
+        "surface": "#FFFFFF",
+        "onSurface": "#3B0A45"
+      },
+      "dark": {
+        "ground": "#3B0A45",
+        "mark": "#00E5D4",
+        "surface": "#4F2258",
+        "onSurface": "#FFFFFF"
+      }
     }
   }
 }
