@@ -1,20 +1,20 @@
 # TAC Solutions: Logo und Farben
 
-Standard-Theme ist **Gelb auf Lila** (`gelb-lila`). Sechs weitere Themes liegen fertig bereit.
+Standard-Theme ist **Marine und Grellgelb** (`marine-grellgelb`). Sechs weitere Themes liegen fertig bereit.
 
 ## Einbau
 
 ```html
 <link rel="stylesheet" href="/brand/themes.css">
-<link rel="icon" href="/brand/icons/gelb-lila/favicon.ico" sizes="32x32">
-<link rel="icon" href="/brand/icons/gelb-lila/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/brand/icons/gelb-lila/apple-touch-icon.png">
+<link rel="icon" href="/brand/icons/marine-grellgelb/favicon.ico" sizes="32x32">
+<link rel="icon" href="/brand/icons/marine-grellgelb/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/brand/icons/marine-grellgelb/apple-touch-icon.png">
 ```
 
 Theme und Modus stehen als Attribute am `<html>`-Element oder an jedem anderen Element:
 
 ```html
-<html lang="de" data-tac-theme="gelb-lila" data-tac-mode="light">
+<html lang="de" data-tac-theme="marine-grellgelb" data-tac-mode="light">
 ```
 
 - `data-tac-theme`: `gelb-lila`, `marine-gelb`, `marine-grellgelb`, `elektroblau`, `giftgruen`, `ultraviolett`, `textmarker`
