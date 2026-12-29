@@ -33,7 +33,12 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) var(--a); align-items: end; }
 .hero-text { padding-block: clamp(20px, 3vw, 44px) clamp(28px, 5vw, 64px); }
-h1 { font-size: clamp(4.4rem, 11.6vw, 9.2rem); line-height: .93; letter-spacing: -.04em; }
+h1 { line-height: .93; letter-spacing: -.04em; }
+/* Startseite: jeder Satz eine Zeile. Die Schrift ragt über ihre Spalte hinaus, auf dieser Höhe ist das A noch schmal */
+.start .hero { align-items: center; }
+.start .hero-text { padding-top: 0; }
+.start .big-a { align-self: end; }
+.start h1 { font-size: clamp(4.1rem, 7.5vw, 6.1rem); line-height: 1; white-space: nowrap; }
 /* Untertitel, bricht nur zwischen den beiden Sätzen um */
 .punch { margin-top: clamp(20px, 2.6vw, 34px); font-size: clamp(1.35rem, 2.8vw, 2.2rem); line-height: 1.15; font-weight: 800; letter-spacing: -.02em; }
 .punch span { display: inline-block; }
@@ -69,6 +74,8 @@ h1 span, .role span, .what span { display: block; }
 @media (max-width: 900px) {
   body { --a: clamp(170px, 54vw, 460px); }
   .hero { grid-template-columns: minmax(0, 1fr); }
+  .start .hero-text { padding-top: clamp(20px, 3vw, 44px); }
+  .start h1 { font-size: clamp(2.7rem, 14.2vw, 6.6rem); line-height: .98; }
   .role { display: block; }
   .role + .role { margin-top: 20px; }
   .role h2 { font-size: 2.6rem; }
