@@ -6,7 +6,6 @@
     'marine-grellgelb': ['Marine und Grellgelb', 'Navy and neon yellow'],
     'marine-gelb': ['Marine und Gelb', 'Navy and yellow'],
     'gelb-lila': ['Gelb auf Lila', 'Yellow and purple'],
-    'elektroblau': ['Elektroblau', 'Electric blue'],
     'ultraviolett': ['Ultraviolett', 'Ultraviolet'],
     'giftgruen': ['Giftgrün', 'Toxic green'],
     'textmarker': ['Textmarker', 'Highlighter'],

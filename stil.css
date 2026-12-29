@@ -43,9 +43,7 @@ h1 span, .role span, .what span { display: block; }
 .roles-text { padding-block: clamp(44px, 5vw, 68px) 10px; margin-right: calc(var(--a) * .60674); }
 .roles h2 { padding-bottom: 30px; font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.1; letter-spacing: -.02em; }
 .roles h2 span { display: inline-block; }
-.role { position: relative; display: flex; flex-wrap: wrap; gap: 10px 32px; padding-block: calc(clamp(20px, 2.4vw, 30px) + 5px) clamp(30px, 3.6vw, 46px); }
-/* Linie mit Abstand zum Pfeil */
-.role::before { content: ""; position: absolute; top: 0; left: 0; right: clamp(24px, 10vw, 120px); height: 5px; background: currentColor; }
+.role { display: flex; flex-wrap: wrap; gap: 10px 32px; padding-block: clamp(10px, 1.2vw, 16px) clamp(30px, 3.6vw, 46px); }
 .role h3 { flex: 1 1 200px; font-size: clamp(2.6rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -.03em; }
 .role p { flex: 2 1 280px; max-width: calc(26em + 20px); padding-right: 20px; font-size: 19px; }
 
@@ -88,13 +86,12 @@ h1 span, .role span, .what span { display: block; }
 .mode:hover svg { transform: rotate(180deg); }
 .switches button:focus-visible { outline: 3px solid currentColor; }
 /* Farbauswahl: je Theme ein A in seinen Farben */
-.palette { position: absolute; z-index: 5; top: calc(100% + 18px); right: -4px; display: grid; grid-template-columns: repeat(7, 40px); gap: 8px; padding: 10px; background: var(--tac-mark); color: var(--tac-ground); }
+.palette { position: absolute; z-index: 5; top: calc(100% + 18px); right: -4px; display: grid; grid-template-columns: repeat(6, 40px); gap: 8px; padding: 10px; background: var(--tac-mark); color: var(--tac-ground); }
 .palette button { padding: 3px; border: 3px solid transparent; background: none; color: inherit; cursor: pointer; }
 .palette button[aria-pressed="true"] { border-color: currentColor; }
 .palette span { display: block; padding: 9px 4px 0; background: var(--tac-ground); color: var(--tac-mark); box-shadow: 0 0 0 1px var(--tac-mark); }
 .palette button:hover span { transform: translateY(-2px); }
 .palette svg { width: 100%; }
-@media (max-width: 380px) { .palette { grid-template-columns: repeat(4, 44px); } }
 @media (max-width: 360px) { .top .home svg { width: 160px; } }
 
 /* Unterseiten: wie die Startseite, nur mit kleinerem A. Der Pfeil läuft neben dem Text bis zum Fuß.
@@ -134,7 +131,7 @@ h1 span, .role span, .what span { display: block; }
 html { --auf-ground: none; --auf-mark: invert(1); }
 html[data-tac-mode="dark"] { --auf-ground: invert(1); --auf-mark: none; }
 @media (prefers-color-scheme: dark) { html[data-tac-mode="auto"] { --auf-ground: invert(1); --auf-mark: none; } }
-/* diese beiden haben auch in der hellen Ansicht einen dunklen Grund */
-html:is([data-tac-theme="elektroblau"], [data-tac-theme="ultraviolett"]) { --auf-ground: invert(1); --auf-mark: none; }
+/* Ultraviolett hat auch in der hellen Ansicht einen dunklen Grund */
+html[data-tac-theme="ultraviolett"] { --auf-ground: invert(1); --auf-mark: none; }
 .in img { filter: var(--auf-ground); }
 .on-mark .in img { filter: var(--auf-mark); }
