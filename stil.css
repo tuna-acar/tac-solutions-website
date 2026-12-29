@@ -7,7 +7,6 @@ body {
   min-height: 100vh;
   /* width of the big A; the arrow stem below is derived from it */
   --a: clamp(300px, 44vw, 560px);
-  --stem-short: clamp(56px, 12vw, 90px);
   margin: 0;
   /* färbt auf neueren iPhones auch den Bereich um die Uhrzeit */
   background: var(--tac-ground);
@@ -64,13 +63,18 @@ h1 span, .role span, .what span { display: block; }
 .up svg { width: clamp(104px, 17vw, 216px); transition: transform .2s; transform-origin: bottom; }
 .up:hover svg { transform: scaleY(1.06); }
 
+/* Schmal: der Pfeil läuft auch hier durch, die Texte stehen links daneben untereinander */
 @media (max-width: 900px) {
-  body { --a: clamp(230px, 62vw, 460px); }
+  body { --a: clamp(170px, 54vw, 460px); }
   .hero { grid-template-columns: minmax(0, 1fr); }
-  .stem { height: var(--stem-short); }
-  .roles-text { margin-right: 0; padding-top: calc(var(--stem-short) + 44px); }
-  .foot { grid-template: "what what" auto "nav nav" auto "touch touch" auto "address up" auto / minmax(0, 1fr) auto; gap: 28px 20px; }
-  .touch { padding-bottom: 0; }
+  .role { display: block; }
+  .roles h2 { font-size: clamp(1.3rem, 6.2vw, 2.4rem); }
+  .role p { margin-top: 12px; padding-right: 8px; font-size: clamp(16px, 4.1vw, 19px); text-wrap: balance; }
+  .foot { grid-template: "what touch" auto "nav up" auto "address up" 1fr / minmax(0, 1fr) auto; gap: 36px 20px; }
+  .what { font-size: clamp(1.9rem, 8.6vw, 3.6rem); }
+  .touch { align-self: start; padding: 6px 0 0; }
+  .address { padding-bottom: 32px; }
+  .up svg { width: clamp(124px, 36vw, 300px); }
 }
 
 /* Ergänzt: Logo als Link, Umschalter */
@@ -98,7 +102,10 @@ h1 span, .role span, .what span { display: block; }
 .page ul, .page ol { margin-bottom: 0; padding-left: 1.2em; }
 @media (max-width: 900px) {
   .sub { --a: clamp(130px, 40vw, 300px); }
-  .page { padding-right: 0; }
+  /* hier endet der Pfeil unter der Kante, der Text braucht die volle Breite */
+  .sub { --stem-short: clamp(56px, 12vw, 90px); }
+  .sub .stem { height: var(--stem-short); }
+  .page { margin-right: 0; padding-right: 0; padding-top: calc(var(--stem-short) + 44px); }
   .sub h1 { font-size: clamp(2.7rem, 14vw, 7rem); }
 }
 @media (max-width: 700px) {
