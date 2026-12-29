@@ -42,8 +42,7 @@ Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface`
 
 | Datei | Einsatz |
 |---|---|
-| `src/logo.svg` | gestapelt, folgt dem Theme |
-| `src/logo-line.svg` | einzeilig für Kopfzeilen, SOLUTIONS läuft aus dem C heraus, folgt dem Theme. Ab 30 Pixel Höhe, darunter das A allein |
+| `src/logo.svg` | das Logo: SOLUTIONS steht unter TAC, folgt dem Theme |
 | `src/icon.svg` | nur das A, folgt dem Theme |
 | `logo/marine-gelb/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
 | `logo/mono/` | Schwarz und Weiß, für Verträge auch als PDF und PNG |
@@ -57,7 +56,7 @@ Der Pfeil im A ist immer eine Aussparung. Er zeigt den Hintergrund und bekommt n
 ## Regeln
 
 - Nie Gelb neben Rot und nie Orange neben Rot. Das gilt auch für neue Themes, Buttons, Hinweise und Grafiken.
-- Mindestbreite: gestapelt 80 Pixel, einzeilig 160 Pixel. Darunter nur das A.
+- Mindestbreite: 80 Pixel. Darunter nur das A.
 - Rundum Platz lassen, mindestens so viel, wie der Balken des T hoch ist.
 - Druck: Die Farben sind für den Bildschirm gewählt. CMYK- und Sonderfarben bitte mit der Druckerei am Farbfächer festlegen.
 

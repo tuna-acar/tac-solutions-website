@@ -28,7 +28,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 .on-mark { background: var(--tac-mark); color: var(--tac-ground); }
 
 .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 26px; }
-.top svg { width: clamp(176px, 17vw, 218px); }
+.top svg { width: clamp(112px, 10vw, 136px); }
 .top a { padding-block: 10px; font-weight: 700; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) var(--a); align-items: end; }
@@ -98,7 +98,6 @@ html[data-tac-theme="rot-weiss"] .palette { background: var(--tac-surface); colo
 .palette span { display: block; padding: 9px 4px 0; background: var(--tac-ground); color: var(--tac-mark); box-shadow: 0 0 0 1px var(--tac-mark); }
 .palette button:hover span { transform: translateY(-2px); }
 .palette svg { width: 100%; }
-@media (max-width: 360px) { .top .home svg { width: 160px; } }
 
 /* Unterseiten: wie die Startseite, nur mit kleinerem A. Der Pfeil läuft neben dem Text bis zum Fuß.
    In .hero-text: h1, p, .note. In .page: je Abschnitt ein h2 (links) und der Text dazu (rechts) */

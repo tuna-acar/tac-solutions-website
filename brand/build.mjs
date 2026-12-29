@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const root = dirname(fileURLToPath(import.meta.url));
 const at = (...p) => join(root, ...p);
 const { default: standard, themes } = JSON.parse(readFileSync(at('themes.json'), 'utf8'));
-const src = Object.fromEntries(['logo', 'logo-line', 'icon', 'favicon'].map(n => [n, readFileSync(at('src', `${n}.svg`), 'utf8')]));
+const src = Object.fromEntries(['logo', 'icon', 'favicon'].map(n => [n, readFileSync(at('src', `${n}.svg`), 'utf8')]));
 
 // ---------- themes.css
 const vars = c => [
@@ -40,11 +40,9 @@ for (const [id, t] of Object.entries(themes)) {
 for (const mode of ['light', 'dark']) {
   const { mark } = themes[standard][mode];
   put(`logo/${standard}/logo-${mode}.svg`, fix(src.logo, { mark }));
-  put(`logo/${standard}/logo-line-${mode}.svg`, fix(src['logo-line'], { mark }));
 }
 for (const [name, mark] of [['black', '#000000'], ['white', '#FFFFFF']]) {
   put(`logo/mono/logo-${name}.svg`, fix(src.logo, { mark }));
-  put(`logo/mono/logo-line-${name}.svg`, fix(src['logo-line'], { mark }));
 }
 
 // ---------- PNG, ICO, PDF
@@ -74,8 +72,6 @@ for (const id of Object.keys(themes)) {
   writeFileSync(at(dir, 'favicon.ico'), ico(sizes)); rmSync(at(dir, 'tmp.png'));
   if (id !== standard) rmSync(at(icon));
 }
-for (const n of ['logo', 'logo-line']) {
-  render(`logo/mono/${n}-black.svg`, `logo/mono/${n}-black.png`, '-w', '2400');
-  render(`logo/mono/${n}-black.svg`, `logo/mono/${n}-black.pdf`, '-f', 'pdf');
-}
+render('logo/mono/logo-black.svg', 'logo/mono/logo-black.png', '-w', '2400');
+render('logo/mono/logo-black.svg', 'logo/mono/logo-black.pdf', '-f', 'pdf');
 console.log(`Fertig: ${Object.keys(themes).length} Themes.`);
