@@ -136,33 +136,18 @@
         "onSurface": "#FFFFFF"
       }
     },
-    "mint-tannengruen": {
-      "name": "Mint und Tannengrün",
+    "rosa-kobalt": {
+      "name": "Rosa und Kobalt",
       "light": {
-        "ground": "#9DFFD0",
-        "mark": "#00382B",
+        "ground": "#FFB8DC",
+        "mark": "#1400C8",
         "surface": "#FFFFFF",
-        "onSurface": "#00382B"
+        "onSurface": "#1400C8"
       },
       "dark": {
-        "ground": "#00382B",
-        "mark": "#9DFFD0",
-        "surface": "#1A4C40",
-        "onSurface": "#FFFFFF"
-      }
-    },
-    "tuerkis-pflaume": {
-      "name": "Türkis und Pflaume",
-      "light": {
-        "ground": "#00E5D4",
-        "mark": "#3B0A45",
-        "surface": "#FFFFFF",
-        "onSurface": "#3B0A45"
-      },
-      "dark": {
-        "ground": "#3B0A45",
-        "mark": "#00E5D4",
-        "surface": "#4F2258",
+        "ground": "#1400C8",
+        "mark": "#FFB8DC",
+        "surface": "#2B1ACE",
         "onSurface": "#FFFFFF"
       }
     }

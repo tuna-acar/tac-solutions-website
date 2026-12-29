@@ -10,7 +10,7 @@
     'textmarker': ['Textmarker', 'Highlighter'],
     'orange-nachtblau': ['Orange und Nachtblau', 'Orange and midnight blue'],
     'magenta-nachtblau': ['Magenta und Nachtblau', 'Magenta and midnight blue'],
-    'tuerkis-pflaume': ['Türkis und Pflaume', 'Turquoise and plum'],
+    'rosa-kobalt': ['Rosa und Kobalt', 'Pink and cobalt'],
   };
   const wurzel = document.documentElement;
   const geraet = matchMedia('(prefers-color-scheme: dark)');

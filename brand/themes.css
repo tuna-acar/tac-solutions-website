@@ -49,12 +49,7 @@
 [data-tac-theme="magenta-nachtblau"][data-tac-mode="dark"] { --tac-ground: #12093A; --tac-mark: #FF5FA2; --tac-surface: #2A224E; --tac-on-surface: #FFFFFF; }
 @media (prefers-color-scheme: dark) { [data-tac-theme="magenta-nachtblau"][data-tac-mode="auto"] { --tac-ground: #12093A; --tac-mark: #FF5FA2; --tac-surface: #2A224E; --tac-on-surface: #FFFFFF; } }
 
-/* Mint und Tannengrün */
-[data-tac-theme="mint-tannengruen"] { --tac-ground: #9DFFD0; --tac-mark: #00382B; --tac-surface: #FFFFFF; --tac-on-surface: #00382B; }
-[data-tac-theme="mint-tannengruen"][data-tac-mode="dark"] { --tac-ground: #00382B; --tac-mark: #9DFFD0; --tac-surface: #1A4C40; --tac-on-surface: #FFFFFF; }
-@media (prefers-color-scheme: dark) { [data-tac-theme="mint-tannengruen"][data-tac-mode="auto"] { --tac-ground: #00382B; --tac-mark: #9DFFD0; --tac-surface: #1A4C40; --tac-on-surface: #FFFFFF; } }
-
-/* Türkis und Pflaume */
-[data-tac-theme="tuerkis-pflaume"] { --tac-ground: #00E5D4; --tac-mark: #3B0A45; --tac-surface: #FFFFFF; --tac-on-surface: #3B0A45; }
-[data-tac-theme="tuerkis-pflaume"][data-tac-mode="dark"] { --tac-ground: #3B0A45; --tac-mark: #00E5D4; --tac-surface: #4F2258; --tac-on-surface: #FFFFFF; }
-@media (prefers-color-scheme: dark) { [data-tac-theme="tuerkis-pflaume"][data-tac-mode="auto"] { --tac-ground: #3B0A45; --tac-mark: #00E5D4; --tac-surface: #4F2258; --tac-on-surface: #FFFFFF; } }
+/* Rosa und Kobalt */
+[data-tac-theme="rosa-kobalt"] { --tac-ground: #FFB8DC; --tac-mark: #1400C8; --tac-surface: #FFFFFF; --tac-on-surface: #1400C8; }
+[data-tac-theme="rosa-kobalt"][data-tac-mode="dark"] { --tac-ground: #1400C8; --tac-mark: #FFB8DC; --tac-surface: #2B1ACE; --tac-on-surface: #FFFFFF; }
+@media (prefers-color-scheme: dark) { [data-tac-theme="rosa-kobalt"][data-tac-mode="auto"] { --tac-ground: #1400C8; --tac-mark: #FFB8DC; --tac-surface: #2B1ACE; --tac-on-surface: #FFFFFF; } }
