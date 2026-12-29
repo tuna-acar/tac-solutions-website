@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de" data-tac-theme="{{default}}" data-tac-mode="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAC Themes</title>
+<link rel="stylesheet" href="themes.css">
+<link rel="icon" href="icons/{{default}}/favicon.svg" type="image/svg+xml">
+<style>
+body{margin:0;font:17px/1.5 system-ui,sans-serif;background:var(--tac-surface);color:var(--tac-on-surface)}
+.leiste{display:flex;flex-wrap:wrap;gap:8px;padding:14px 5vw}
+.leiste button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:6px;cursor:pointer;background:none;color:inherit;border:2px solid currentColor}
+.leiste button[aria-pressed=true]{background:var(--tac-on-surface);color:var(--tac-surface)}
+<!--demo-css-->
+.demo svg{display:block;height:auto}
+.demo .kopf{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 5%;background:var(--tac-ground);color:var(--tac-mark)}
+.demo .kopf svg{width:min(250px,56%)}.demo .kopf div{display:flex;gap:22px;font-weight:600}
+.demo .buehne{display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center;padding:clamp(28px,5vw,64px) 5% clamp(36px,6vw,80px);background:var(--tac-ground);color:var(--tac-mark)}
+.demo .titel{font-size:clamp(30px,4.6vw,56px);line-height:1.04;font-weight:800;letter-spacing:-.02em;margin:0 0 22px}
+.demo .knopf{display:inline-block;background:var(--tac-mark);color:var(--tac-ground);font-weight:700;padding:14px 22px;border-radius:6px}
+.demo .flaeche{display:flex;gap:22px;align-items:center;padding:30px 5%;background:var(--tac-surface);color:var(--tac-on-surface)}
+.demo .flaeche svg{width:64px;flex:none;border-radius:22%}.demo .flaeche p{margin:0;max-width:60ch}
+@media(max-width:620px){.demo .kopf div{display:none}.demo .buehne{grid-template-columns:1fr;gap:30px}}
+<!--/demo-css-->
+</style>
+</head>
+<body>
+<div class="leiste">{{buttons}}<button type="button" data-mode="light" aria-pressed="true">Lauter Grund</button><button type="button" data-mode="dark" aria-pressed="false">Dunkler Grund</button></div>
+<!--demo--><div class="demo">
+<div class="kopf">{{logo-line}}<div><span>Beteiligungen</span><span>Produkte</span><span>Kontakt</span></div></div>
+<div class="buehne"><div><p class="titel">Wir beteiligen uns, gründen und bauen selbst.</p><span class="knopf">Kontakt aufnehmen</span></div>{{logo}}</div>
+<div class="flaeche">{{icon}}<p>Ruhige Fläche für längere Texte. Hier steht Beispieltext, damit sichtbar wird, wie sich ein Absatz im jeweiligen Theme liest.</p></div>
+</div><!--/demo-->
+<script>
+const root = document.documentElement;
+document.querySelectorAll('.leiste button').forEach(b => b.addEventListener('click', () => {
+  if (b.dataset.theme) root.dataset.tacTheme = b.dataset.theme; else root.dataset.tacMode = b.dataset.mode;
+  document.querySelectorAll('.leiste button').forEach(x => x.setAttribute('aria-pressed',
+    x.dataset.theme ? x.dataset.theme === root.dataset.tacTheme : x.dataset.mode === root.dataset.tacMode));
+}));
+</script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+{
+  "default": "gelb-lila",
+  "themes": {
+    "gelb-lila": {
+      "name": "Gelb auf Lila",
+      "light": {
+        "ground": "#FFD21A",
+        "mark": "#5200C2",
+        "surface": "#FFFFFF",
+        "onSurface": "#3A0090"
+      },
+      "dark": {
+        "ground": "#3A0090",
+        "mark": "#FFD21A",
+        "surface": "#4E1A9B",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "marine-gelb": {
+      "name": "Marine und Gelb",
+      "light": {
+        "ground": "#FFDD00",
+        "mark": "#0B1F52",
+        "surface": "#FFFFFF",
+        "onSurface": "#0B1F52"
+      },
+      "dark": {
+        "ground": "#0B1F52",
+        "mark": "#FFDD00",
+        "surface": "#233563",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "marine-grellgelb": {
+      "name": "Marine und Grellgelb",
+      "light": {
+        "ground": "#F6FF00",
+        "mark": "#0B1F52",
+        "surface": "#FFFFFF",
+        "onSurface": "#0B1F52"
+      },
+      "dark": {
+        "ground": "#0B1F52",
+        "mark": "#F6FF00",
+        "surface": "#233563",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "elektroblau": {
+      "name": "Elektroblau",
+      "light": {
+        "ground": "#0A2BFF",
+        "mark": "#FFFFFF",
+        "surface": "#FFFFFF",
+        "onSurface": "#06104F"
+      },
+      "dark": {
+        "ground": "#06104F",
+        "mark": "#4FE3FF",
+        "surface": "#1F2861",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "giftgruen": {
+      "name": "Giftgrün",
+      "light": {
+        "ground": "#00E06E",
+        "mark": "#2B0068",
+        "surface": "#FFFFFF",
+        "onSurface": "#2B0068"
+      },
+      "dark": {
+        "ground": "#2B0068",
+        "mark": "#00E87A",
+        "surface": "#401A77",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "ultraviolett": {
+      "name": "Ultraviolett",
+      "light": {
+        "ground": "#5A14FF",
+        "mark": "#E4FF3D",
+        "surface": "#FFFFFF",
+        "onSurface": "#17004F"
+      },
+      "dark": {
+        "ground": "#17004F",
+        "mark": "#E4FF3D",
+        "surface": "#2E1A61",
+        "onSurface": "#FFFFFF"
+      }
+    },
+    "textmarker": {
+      "name": "Textmarker",
+      "light": {
+        "ground": "#E2F03A",
+        "mark": "#17190C",
+        "surface": "#FFFFFF",
+        "onSurface": "#17190C"
+      },
+      "dark": {
+        "ground": "#17190C",
+        "mark": "#E2F03A",
+        "surface": "#2E3024",
+        "onSurface": "#FFFFFF"
+      }
+    }
+  }
+}
