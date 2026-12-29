@@ -1,3 +1,3 @@
 # tac-solutions.tech
 
-Website der TAC Solutions UG, ausgeliefert über GitHub Pages.
+Website der TAC Solutions UG.
