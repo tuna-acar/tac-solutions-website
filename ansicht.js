@@ -4,10 +4,10 @@
   const STANDARD = 'papier-schwarz';
   // Reihenfolge = zwei Reihen zu vier. Rot steht nie neben Gelb oder Orange (Markenregel).
   const THEMES = {
-    'marine-gelb': ['Marine und Gelb', 'Navy and yellow'],
-    'giftgruen': ['Giftgrün', 'Toxic green'],
-    'orange-nachtblau': ['Orange und Nachtblau', 'Orange and midnight blue'],
     'papier-schwarz': ['Papier und Schwarz', 'Paper and black'],
+    'marine-gelb': ['Marine und Gelb', 'Navy and yellow'],
+    'orange-nachtblau': ['Orange und Nachtblau', 'Orange and midnight blue'],
+    'giftgruen': ['Giftgrün', 'Toxic green'],
     'magenta-nachtblau': ['Magenta und Nachtblau', 'Magenta and midnight blue'],
     'ultraviolett': ['Ultraviolett', 'Ultraviolet'],
     'rosa-kobalt': ['Rosa und Kobalt', 'Pink and cobalt'],
