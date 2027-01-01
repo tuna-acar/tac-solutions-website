@@ -1,6 +1,6 @@
 # TAC Solutions: Logo und Farben
 
-Standard-Theme ist **Papier und Schwarz** (`papier-schwarz`). Neun weitere stehen in der Farbauswahl der Website.
+Standard-Theme ist **Papier und Schwarz** (`papier-schwarz`). Sieben weitere stehen in der Farbauswahl der Website.
 
 ## Einbau
 
@@ -17,8 +17,8 @@ Theme und Modus stehen als Attribute am `<html>`-Element oder an jedem anderen E
 <html lang="de" data-tac-theme="papier-schwarz" data-tac-mode="light">
 ```
 
-- `data-tac-theme`: `marine-gelb`, `marine-grellgelb`, `giftgruen`, `ultraviolett`, `textmarker`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`, `papier-schwarz`, `rot-weiss`
-- `data-tac-mode`: `light` (lauter Grund), `dark` (dunkler Grund), `auto` (folgt dem Betriebssystem)
+- `data-tac-theme`: `marine-gelb`, `giftgruen`, `ultraviolett`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`, `papier-schwarz`, `rot-weiss`
+- `data-tac-mode`: `light` (lauter Grund), `dark` (dunkler Grund), `auto` (folgt dem Betriebssystem). Ultraviolett ist umgekehrt: dunkel hat dort den lauten Grund
 
 Wechsel zur Laufzeit:
 

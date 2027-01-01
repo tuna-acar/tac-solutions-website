@@ -16,21 +16,6 @@
         "onSurface": "#FFFFFF"
       }
     },
-    "marine-grellgelb": {
-      "name": "Marine und Grellgelb",
-      "light": {
-        "ground": "#F6FF00",
-        "mark": "#0B1F52",
-        "surface": "#FFFFFF",
-        "onSurface": "#0B1F52"
-      },
-      "dark": {
-        "ground": "#0B1F52",
-        "mark": "#F6FF00",
-        "surface": "#233563",
-        "onSurface": "#FFFFFF"
-      }
-    },
     "giftgruen": {
       "name": "Giftgrün",
       "light": {
@@ -55,24 +40,9 @@
         "onSurface": "#17004F"
       },
       "dark": {
-        "ground": "#17004F",
-        "mark": "#E4FF3D",
-        "surface": "#2E1A61",
-        "onSurface": "#FFFFFF"
-      }
-    },
-    "textmarker": {
-      "name": "Textmarker",
-      "light": {
-        "ground": "#E2F03A",
-        "mark": "#17190C",
-        "surface": "#FFFFFF",
-        "onSurface": "#17190C"
-      },
-      "dark": {
-        "ground": "#17190C",
-        "mark": "#E2F03A",
-        "surface": "#2E3024",
+        "ground": "#E4FF3D",
+        "mark": "#5A14FF",
+        "surface": "#4E21BC",
         "onSurface": "#FFFFFF"
       }
     },
