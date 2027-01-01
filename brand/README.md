@@ -43,7 +43,9 @@ Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface`
 | Datei | Einsatz |
 |---|---|
 | `src/logo.svg` | das Logo: SOLUTIONS steht unter TAC, folgt dem Theme |
-| `src/icon.svg` | nur das A, folgt dem Theme |
+| `src/logo-line.svg` | das Logo in einer Zeile, für schmale, breite Flächen |
+| `src/a.svg` | nur das A ohne Fläche, folgt dem Theme |
+| `src/icon.svg` | das A auf einer Fläche, Vorlage für die Symbole |
 | `logo/papier-schwarz/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
 | `logo/mono/` | Schwarz und Weiß, für Verträge auch als PDF und PNG |
 | `icons/<theme>/` | Favicon und Apple Touch Icon |

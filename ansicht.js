@@ -62,7 +62,7 @@
       k.dataset.farben = id;
       k.title = deutsch ? name : english;
       k.setAttribute('aria-label', k.title);
-      k.innerHTML = `<span data-tac-theme="${id}"${id === 'rot-weiss' ? ' data-tac-mode="dark"' : ''}><svg viewBox="454 0 712 700" aria-hidden="true" fill="currentColor"><path d="M454 700L687 0L933 0L1166 700L886 700L886 448L1002 448L810 190L618 448L734 448L734 700Z"/></svg></span>`;
+      k.innerHTML = `<span data-tac-theme="${id}"${id === 'rot-weiss' ? ' data-tac-mode="dark"' : ''}><svg viewBox="0 0 783.2 700" aria-hidden="true" fill="currentColor"><path d="M0 700L256.3 0L526.9 0L783.2 700L475.2 700L475.2 448L602.8 448L391.6 190L180.4 448L308 448L308 700Z"/></svg></span>`;
       k.addEventListener('click', () => { farben = id; merken('farben', id === STANDARD ? null : id); zeigen(); });
       leiste.append(k);
     }

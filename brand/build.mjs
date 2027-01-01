@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const root = dirname(fileURLToPath(import.meta.url));
 const at = (...p) => join(root, ...p);
 const { default: standard, themes } = JSON.parse(readFileSync(at('themes.json'), 'utf8'));
-const src = Object.fromEntries(['logo', 'icon', 'favicon'].map(n => [n, readFileSync(at('src', `${n}.svg`), 'utf8')]));
+const src = Object.fromEntries(['logo', 'logo-line', 'icon', 'favicon'].map(n => [n, readFileSync(at('src', `${n}.svg`), 'utf8')]));
 
 // ---------- themes.css
 const vars = c => [
@@ -29,7 +29,10 @@ writeFileSync(at('themes.css'), css);
 const fix = (svg, { ground, mark }) => svg
   .replace(/var\(--tac-ground,[^)]*\)/g, ground)
   .replace(/var\(--tac-mark,[^)]*\)/g, mark)
-  .replace(/ class="[^"]*"/g, '');
+  .replace(/ class="[^"]*"/g, '')
+  // Metadaten aus Vorlagen nicht in die erzeugten Dateien übernehmen
+  .replace(/\s*<metadata>[\s\S]*?<\/metadata>/g, '')
+  .replace(/ xmlns:c2pa="[^"]*"/g, '');
 const put = (path, data) => { mkdirSync(dirname(at(path)), { recursive: true }); writeFileSync(at(path), data); };
 
 for (const d of ['logo', 'icons']) rmSync(at(d), { recursive: true, force: true });
@@ -40,9 +43,11 @@ for (const [id, t] of Object.entries(themes)) {
 for (const mode of ['light', 'dark']) {
   const { mark } = themes[standard][mode];
   put(`logo/${standard}/logo-${mode}.svg`, fix(src.logo, { mark }));
+  put(`logo/${standard}/logo-line-${mode}.svg`, fix(src['logo-line'], { mark }));
 }
 for (const [name, mark] of [['black', '#000000'], ['white', '#FFFFFF']]) {
   put(`logo/mono/logo-${name}.svg`, fix(src.logo, { mark }));
+  put(`logo/mono/logo-line-${name}.svg`, fix(src['logo-line'], { mark }));
 }
 
 // ---------- PNG, ICO, PDF

@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="TAC Solutions">
   <title>TAC Solutions</title>
   <path class="tac-grund" fill="var(--tac-ground, #FFD21A)" d="M0 0H100V100H0Z"/>
-  <path class="tac-a" fill="var(--tac-mark, #5200C2)" d="M15 84.41L37.91 15.59L62.09 15.59L85 84.41L57.47 84.41L57.47 59.63L68.88 59.63L50 34.27L31.12 59.63L42.53 59.63L42.53 84.41Z"/>
-</svg>
+  <path class="tac-a" fill="var(--tac-mark, #5200C2)" d="M13.00 83.07L37.22 16.93L62.78 16.93L87.00 83.07L57.90 83.07L57.90 59.26L69.96 59.26L50.00 34.88L30.04 59.26L42.10 59.26L42.10 83.07Z"/></svg>
