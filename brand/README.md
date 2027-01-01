@@ -1,20 +1,20 @@
 # TAC Solutions: Logo und Farben
 
-Standard-Theme ist **Papier und Schwarz** (`papier-schwarz`). Sieben weitere stehen in der Farbauswahl der Website.
+Standard ist **Papier und Schwarz** (`papier-schwarz`) in der dunklen Ansicht. Sieben weitere stehen in der Farbauswahl der Website.
 
 ## Einbau
 
 ```html
 <link rel="stylesheet" href="/brand/themes.css">
-<link rel="icon" href="/brand/icons/papier-schwarz/favicon.ico" sizes="32x32">
-<link rel="icon" href="/brand/icons/papier-schwarz/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/brand/icons/papier-schwarz/apple-touch-icon.png">
+<link rel="icon" href="/brand/icons/papier-schwarz/favicon-dark.ico" sizes="32x32">
+<link rel="icon" href="/brand/icons/papier-schwarz/favicon-dark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/brand/icons/papier-schwarz/apple-touch-icon-dark.png">
 ```
 
 Theme und Modus stehen als Attribute am `<html>`-Element oder an jedem anderen Element:
 
 ```html
-<html lang="de" data-tac-theme="papier-schwarz" data-tac-mode="light">
+<html lang="de" data-tac-theme="papier-schwarz" data-tac-mode="dark">
 ```
 
 - `data-tac-theme`: `marine-gelb`, `giftgruen`, `ultraviolett`, `orange-nachtblau`, `magenta-nachtblau`, `rosa-kobalt`, `papier-schwarz`, `rot-weiss`
@@ -48,7 +48,7 @@ Text ist nur in den Paaren `mark` auf `ground` (oder umgekehrt) und `on-surface`
 | `src/icon.svg` | das A auf einer Fläche, Vorlage für die Symbole |
 | `logo/papier-schwarz/` | feste Farben, transparenter Hintergrund, für `<img>`, E-Mail und Präsentationen |
 | `logo/mono/` | Schwarz und Weiß, für Verträge auch als PDF und PNG |
-| `icons/<theme>/` | Favicon und Apple Touch Icon |
+| `icons/<theme>/` | Favicon und Apple Touch Icon, mit `-dark` für die dunkle Ansicht |
 | `icons/papier-schwarz/` | dazu das App-Symbol als SVG und mit 512 Pixeln, für Profile und Konten |
 
 Die Dateien aus `src/` folgen dem Theme nur, wenn das SVG **inline** im HTML steht oder als Komponente eingebunden ist. In einem `<img>` gelten CSS-Variablen nicht, dort bitte die festen Dateien aus `logo/` nehmen.

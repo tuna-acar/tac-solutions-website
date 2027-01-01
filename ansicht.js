@@ -1,7 +1,8 @@
-// Farben und helle oder dunkle Ansicht. Ohne Auswahl gelten das Standard-Theme und die Einstellung des Geräts.
+// Farben und helle oder dunkle Ansicht. Ohne Auswahl gelten das Standard-Theme und die dunkle Ansicht.
 // Gemerkt wird nur eine abweichende Auswahl, und nur im Browser des Besuchers. Die Farben selbst stehen in brand/themes.css.
 {
   const STANDARD = 'papier-schwarz';
+  const ANSICHT = 'dark';
   // Reihenfolge = zwei Reihen zu vier. Rot steht nie neben Gelb oder Orange (Markenregel).
   const THEMES = {
     'papier-schwarz': ['Papier und Schwarz', 'Paper and black'],
@@ -14,10 +15,8 @@
     'rot-weiss': ['Rot und Weiß', 'Red and white'],
   };
   const wurzel = document.documentElement;
-  const geraet = matchMedia('(prefers-color-scheme: dark)');
   const deutsch = wurzel.lang === 'de';
   const leisten = [...document.querySelectorAll('meta[name="theme-color"]')].map(m => [m, m.content]);
-  const vomGeraet = () => geraet.matches ? 'dark' : 'light';
   const lesen = name => { try { return localStorage.getItem(name); } catch { return null; } };
   const merken = (name, wert) => { try { wert ? localStorage.setItem(name, wert) : localStorage.removeItem(name); } catch {} };
 
@@ -27,17 +26,19 @@
   if (!Object.hasOwn(THEMES, farben ?? '')) farben = STANDARD;
 
   const zeigen = () => {
-    wurzel.dataset.tacMode = wahl ?? 'auto';
+    wurzel.dataset.tacMode = wahl ?? ANSICHT;
     wurzel.dataset.tacTheme = farben;
     const grund = getComputedStyle(wurzel).getPropertyValue('--tac-ground').trim();
     for (const [meta, farbe] of leisten) meta.content = wahl || farben !== STANDARD ? grund : farbe;
+    // Symbol im Tab: Farben und hell oder dunkel wie die Seite
+    const endung = (wahl ?? ANSICHT) === 'dark' ? '-dark' : '';
     for (const link of document.querySelectorAll('link[href^="/brand/icons/"]')) {
-      const ziel = link.getAttribute('href').replace(/^\/brand\/icons\/[^/]+/, '/brand/icons/' + farben);
+      const ziel = link.getAttribute('href').replace(/^\/brand\/icons\/[^/]+/, '/brand/icons/' + farben).replace(/(-dark)?(\.\w+)$/, endung + '$2');
       if (link.getAttribute('href') !== ziel) link.setAttribute('href', ziel);
     }
     const knopf = document.querySelector('.mode');
     if (!knopf) return;
-    const zuHell = (wahl ?? vomGeraet()) === 'dark';
+    const zuHell = (wahl ?? ANSICHT) === 'dark';
     knopf.hidden = false;
     knopf.title = deutsch ? (zuHell ? 'Helle Ansicht' : 'Dunkle Ansicht') : (zuHell ? 'Light mode' : 'Dark mode');
     knopf.setAttribute('aria-label', knopf.title);
@@ -76,13 +77,12 @@
   };
 
   zeigen();
-  geraet.addEventListener('change', zeigen);
   document.addEventListener('DOMContentLoaded', () => {
     paletteBauen();
     zeigen();
     document.querySelector('.mode')?.addEventListener('click', () => {
-      const neu = (wahl ?? vomGeraet()) === 'dark' ? 'light' : 'dark';
-      wahl = neu === vomGeraet() ? null : neu;
+      const neu = (wahl ?? ANSICHT) === 'dark' ? 'light' : 'dark';
+      wahl = neu === ANSICHT ? null : neu;
       merken('ansicht', wahl);
       zeigen();
     });

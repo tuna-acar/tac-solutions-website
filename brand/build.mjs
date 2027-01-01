@@ -37,8 +37,10 @@ const put = (path, data) => { mkdirSync(dirname(at(path)), { recursive: true });
 
 for (const d of ['logo', 'icons']) rmSync(at(d), { recursive: true, force: true });
 for (const [id, t] of Object.entries(themes)) {
-  put(`icons/${id}/favicon.svg`, fix(src.favicon, t.light));
-  put(`icons/${id}/icon.svg`, fix(src.icon, t.light));      // Vorlage für die PNG-Dateien, bleibt nur beim Standard
+  for (const [ende, farben] of [['', t.light], ['-dark', t.dark]]) {
+    put(`icons/${id}/favicon${ende}.svg`, fix(src.favicon, farben));
+    put(`icons/${id}/icon${ende}.svg`, fix(src.icon, farben));  // Vorlage für die PNG-Dateien, bleibt nur beim Standard hell
+  }
 }
 for (const mode of ['light', 'dark']) {
   const { mark } = themes[standard][mode];
@@ -66,16 +68,16 @@ const ico = pngs => {                                    // ICO-Datei mit eingeb
   });
   return Buffer.concat([head, ...pngs.map(p => p[1])]);
 };
-for (const id of Object.keys(themes)) {
-  const dir = `icons/${id}`, icon = `${dir}/icon.svg`;
-  render(icon, `${dir}/apple-touch-icon.png`, '-w', '180');
-  if (id === standard) render(icon, `${dir}/icon-512.png`, '-w', '512');
-  const sizes = [[16, `${dir}/favicon.svg`], [32, `${dir}/favicon.svg`], [48, icon]].map(([size, svg]) => {
+for (const id of Object.keys(themes)) for (const ende of ['', '-dark']) {
+  const dir = `icons/${id}`, icon = `${dir}/icon${ende}.svg`, favicon = `${dir}/favicon${ende}.svg`;
+  render(icon, `${dir}/apple-touch-icon${ende}.png`, '-w', '180');
+  if (id === standard && !ende) render(icon, `${dir}/icon-512.png`, '-w', '512');
+  const sizes = [[16, favicon], [32, favicon], [48, icon]].map(([size, svg]) => {
     render(svg, `${dir}/tmp.png`, '-w', String(size));
     return [size, readFileSync(at(dir, 'tmp.png'))];
   });
-  writeFileSync(at(dir, 'favicon.ico'), ico(sizes)); rmSync(at(dir, 'tmp.png'));
-  if (id !== standard) rmSync(at(icon));
+  writeFileSync(at(dir, `favicon${ende}.ico`), ico(sizes)); rmSync(at(dir, 'tmp.png'));
+  if (id !== standard || ende) rmSync(at(icon));
 }
 render('logo/mono/logo-black.svg', 'logo/mono/logo-black.png', '-w', '2400');
 render('logo/mono/logo-black.svg', 'logo/mono/logo-black.pdf', '-f', 'pdf');
